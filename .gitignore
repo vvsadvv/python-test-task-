@@ -1,0 +1,10 @@
+.env.local
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.sqlite3
+booking.db
+htmlcov/
